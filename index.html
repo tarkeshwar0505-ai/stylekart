@@ -1,0 +1,43 @@
+ <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StyleKart - Clothing Store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>StyleKart</h1>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>New Season Collection</h2>
+      <p>Premium fashion for men and women</p>
+    </section>
+
+    <main>
+      <section id="products">
+        <h3>Products</h3>
+        <div id="product-list" class="grid"></div>
+      </section>
+
+      <section id="cart">
+        <h3>Your Cart</h3>
+        <div id="cart-items"></div>
+        <h4>Total: ₹<span id="cart-total">0</span></h4>
+        <button id="checkout-btn">Checkout</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 StyleKart. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
